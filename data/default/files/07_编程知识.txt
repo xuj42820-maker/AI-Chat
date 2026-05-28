@@ -1,0 +1,29 @@
+问题：Python是什么？Python为什么这么流行？Python有什么优势？
+答：Python是一种高级、通用、解释型编程语言，由Guido van Rossum于1991年发布。Python的设计哲学强调代码可读性和简洁性，使用缩进表示代码块，语法清晰易学。Python流行的原因：语法简洁（比Java、C++代码量少3-5倍）、生态丰富（PyPI有50万+第三方库）、应用广泛（Web开发、数据科学、AI、自动化、科学计算）、社区活跃（全球数百万开发者）、跨平台（Windows、Linux、macOS）。Python在AI和数据科学领域的统治地位是其爆发式增长的关键原因，NumPy、Pandas、TensorFlow、PyTorch等库都以Python为主要接口。Python的缺点：运行速度较慢（相比C/C++）、GIL限制多线程性能、移动端支持弱。Python 3.x是当前主流版本，Python 2已于2020年停止维护。
+
+问题：Java是什么？Java和Python有什么区别？Java有什么优势？
+答：Java是Sun Microsystems于1995年发布的面向对象编程语言，遵循"一次编写，到处运行"的理念，通过JVM（Java虚拟机）实现跨平台。Java的核心特点：强类型语言、面向对象、自动内存管理（垃圾回收）、丰富的标准库。Java的优势：性能优秀（JIT编译，接近C++速度）、生态系统成熟（Spring、Hibernate等框架）、企业级应用广泛（银行、电商、电信）、Android开发（Kotlin出现前的主流）。Java与Python的区别：Java需要编译，Python直接解释执行；Java语法冗长，Python简洁；Java性能更好，Python开发效率更高；Java适合大型企业应用，Python适合数据分析和快速原型。Java在大型系统、高并发场景中仍然是首选语言之一。
+
+问题：JavaScript是什么？JS是什么？前端开发用什么语言？
+答：JavaScript是Brendan Eich于1995年创建的脚本语言，最初用于网页交互，现在已发展为全栈开发语言。JavaScript是前端开发的唯一编程语言，所有浏览器都原生支持。JavaScript的核心特性：动态类型、基于原型的面向对象、事件驱动、异步编程（Promise、async/await）。现代JavaScript框架：React（Facebook，组件化）、Vue（尤雨溪，渐进式）、Angular（Google，全功能）。后端JavaScript：Node.js让JavaScript可以在服务器端运行，Express.js是最流行的Web框架。JavaScript的生态：npm是世界上最大的包管理器，有200万+包。TypeScript是JavaScript的超集，添加了静态类型，越来越流行。JavaScript的缺点：类型系统弱（TypeScript弥补）、历史遗留问题多、异步编程复杂。
+
+问题：什么是面向对象编程？OOP是什么？面向对象有什么特点？
+答：面向对象编程（Object-Oriented Programming, OOP）是一种编程范式，将程序组织为"对象"的集合，每个对象包含数据（属性）和行为（方法）。OOP的四大核心概念：封装（将数据和方法绑定在一起，隐藏内部实现）、继承（子类继承父类的属性和方法，实现代码复用）、多态（同一接口可以有不同的实现方式）、抽象（提取共性，忽略细节）。OOP的优势：代码复用性高、可维护性好、模拟现实世界更自然、支持大型团队协作。OOP的经典设计原则：SOLID原则（单一职责、开闭原则、里氏替换、接口隔离、依赖倒置）。支持OOP的语言：Java、C++、Python、C#、Ruby、Go。OOP的局限：过度设计、继承层次过深、不适合所有场景（函数式编程在某些场景更优）。
+
+问题：什么是数据库？数据库有哪些类型？SQL是什么？
+答：数据库（Database）是按照数据结构组织、存储和管理数据的仓库。数据库的主要类型：关系型数据库（RDBMS）：使用表格存储数据，支持SQL查询，如MySQL、PostgreSQL、Oracle、SQL Server；NoSQL数据库：不使用传统表格结构，如MongoDB（文档型）、Redis（键值型）、Neo4j（图数据库）、Cassandra（列族型）；NewSQL数据库：兼具SQL和NoSQL优势，如TiDB、CockroachDB。SQL（Structured Query Language）是用于管理关系型数据库的标准语言，支持数据查询（SELECT）、插入（INSERT）、更新（UPDATE）、删除（DELETE）等操作。数据库的核心概念：表（Table）、行（Row）、列（Column）、主键（Primary Key）、外键（Foreign Key）、索引（Index）。数据库是几乎所有软件系统的基础组件。
+
+问题：什么是API？API接口是什么意思？RESTful API是什么？
+答：API（Application Programming Interface，应用程序编程接口）是软件组件之间交互的接口定义，规定了输入、输出和行为的约定。API就像餐厅的菜单：你不需要知道厨房怎么做菜，只需要按照菜单点菜。API的主要类型：RESTful API（基于HTTP协议，使用JSON格式，最流行）、GraphQL（Facebook，灵活查询）、RPC（远程过程调用）、WebSocket（实时双向通信）。RESTful API的核心概念：资源（URL路径）、HTTP方法（GET查询、POST创建、PUT更新、DELETE删除）、状态码（200成功、404未找到、500服务器错误）、请求头（Content-Type、Authorization）。API设计最佳实践：版本控制（/api/v1/）、清晰的命名、统一的错误格式、完善的文档。API是现代微服务架构和前后端分离的基础。
+
+问题：什么是Git？Git怎么用？版本控制是什么？
+答：Git是Linus Torvalds于2005年创建的分布式版本控制系统，是目前世界上最流行的版本控制工具。Git的核心概念：仓库（Repository，项目的所有文件和历史记录）、提交（Commit，一次保存的快照）、分支（Branch，独立的开发线）、合并（Merge，将分支合并到主分支）、远程仓库（Remote，如GitHub、GitLab）。Git的基本工作流：修改文件→暂存（git add）→提交（git commit）→推送（git push）。Git的优势：分布式（每个开发者都有完整仓库）、分支管理强大、速度快、支持非线性开发。Git的常用命令：git clone（克隆仓库）、git pull（拉取更新）、git branch（创建分支）、git checkout（切换分支）、git merge（合并分支）、git log（查看历史）。GitHub是最大的代码托管平台，也是开源社区的核心。
+
+问题：什么是Docker？容器化是什么？Docker和虚拟机有什么区别？
+答：Docker是2013年发布的容器化平台，允许将应用程序及其依赖打包到一个轻量级、可移植的容器中。Docker的核心概念：镜像（Image，只读模板，包含运行应用所需的一切）、容器（Container，镜像的运行实例）、Dockerfile（定义镜像构建步骤的脚本）、Docker Hub（镜像仓库）。Docker与虚拟机的区别：虚拟机虚拟化整个操作系统，容器只虚拟化应用层；虚拟机启动需要分钟级，容器启动只需秒级；虚拟机占用GB级内存，容器只需MB级；虚拟机隔离性更强，容器更轻量。Docker的优势：环境一致性（开发、测试、生产环境完全相同）、快速部署、资源利用率高、支持微服务架构。Docker通常与Kubernetes（K8s）配合使用，实现容器编排和自动化管理。
+
+问题：什么是云计算？云服务有哪些类型？AWS是什么？
+答：云计算（Cloud Computing）是通过互联网提供计算资源（服务器、存储、数据库、网络等）的服务模式，用户按需使用、按量付费。云计算的三种服务模式：IaaS（基础设施即服务，如AWS EC2、阿里云ECS，提供虚拟机和存储）、PaaS（平台即服务，如Heroku、Google App Engine，提供应用运行平台）、SaaS（软件即服务，如Gmail、Salesforce，提供完整应用）。主要云服务商：AWS（亚马逊，全球市场份额第一）、Azure（微软）、Google Cloud、阿里云（中国第一）、腾讯云、华为云。云计算的优势：弹性伸缩、按需付费、高可用性、全球部署。云计算的部署模式：公有云、私有云、混合云、多云。云计算是现代IT基础设施的核心，几乎所有互联网公司都在使用云服务。
+
+问题：什么是区块链？区块链技术是什么原理？比特币是什么？
+答：区块链（Blockchain）是一种去中心化的分布式账本技术，数据以"区块"的形式按时间顺序链接成"链"，每个区块包含前一个区块的哈希值，确保数据不可篡改。区块链的核心特性：去中心化（无需中央权威机构）、不可篡改（修改一个区块需要修改后续所有区块）、透明性（所有交易公开可验证）、共识机制（PoW工作量证明、PoS权益证明等）。区块链的应用：加密货币（比特币、以太坊）、智能合约（自动执行的程序）、DeFi（去中心化金融）、NFT（非同质化代币）、供应链管理、数字身份。比特币是第一个区块链应用，由中本聪于2008年提出，2009年正式运行。以太坊引入了智能合约，使区块链从单纯的货币系统发展为可编程平台。区块链的局限：性能低、能耗高、监管不确定。

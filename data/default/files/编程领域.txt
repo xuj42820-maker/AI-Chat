@@ -1,0 +1,44 @@
+问题：什么是编程语言？编程语言有哪些类型？怎么选择编程语言？
+答：编程语言是用于与计算机通信的人工语言，用于编写程序来控制计算机的行为。编程语言的类型：编译型语言（源代码编译为机器码执行，如C、C++、Go、Rust）、解释型语言（逐行解释执行，如Python、JavaScript、Ruby）、混合型语言（编译为中间码再解释执行，如Java、C#）。按编程范式分类：面向对象（Java、C++、Python）、函数式（Haskell、Scala、Erlang）、过程式（C、Pascal）、声明式（SQL、HTML）。选择编程语言的建议：初学者推荐Python（语法简洁、应用广泛）、Web前端必须学JavaScript、Web后端推荐Python/Java/Go/Node.js、移动开发推荐Swift（iOS）/Kotlin（Android）、系统编程推荐C/Rust、数据科学推荐Python/R。编程语言没有绝对的好坏，选择取决于项目需求、团队技能和个人目标。
+
+问题：什么是版本控制？Git是什么？Git怎么使用？
+答：版本控制是管理文件变更历史的系统，Git是目前最流行的分布式版本控制系统，由Linus Torvalds于2005年创建。Git的核心概念：仓库（Repository，项目的完整历史记录）、工作区（Working Directory，当前编辑的文件）、暂存区（Staging Area，准备提交的变更）、提交（Commit，保存一次变更的快照）、分支（Branch，独立的开发线路）、合并（Merge，将分支合并）。Git的基本工作流：修改文件→git add（暂存）→git commit（提交）→git push（推送到远程）→git pull（拉取更新）。Git的常用命令：git clone（克隆仓库）、git status（查看状态）、git log（查看历史）、git branch（创建分支）、git checkout（切换分支）、git merge（合并分支）、git stash（临时保存修改）。Git的分布式特性：每个开发者都有完整的仓库副本，可以离线工作。GitHub、GitLab、Gitee是常用的代码托管平台。
+
+问题：什么是Docker？Docker怎么使用？容器化是什么？
+答：Docker是2013年发布的容器化平台，将应用及其依赖打包成轻量级、可移植的容器。Docker的核心概念：镜像（Image，只读模板，包含运行应用的一切）、容器（Container，镜像的运行实例）、Dockerfile（定义镜像构建步骤的脚本）、Docker Hub（镜像仓库）。Docker的基本命令：docker build（构建镜像）、docker run（运行容器）、docker ps（查看运行中的容器）、docker stop（停止容器）、docker rm（删除容器）、docker images（查看镜像）、docker pull（拉取镜像）、docker push（推送镜像）。Dockerfile示例：FROM python:3.11（基础镜像）→COPY . /app（复制文件）→RUN pip install -r requirements.txt（安装依赖）→CMD ["python", "app.py"]（启动命令）。Docker的优势：环境一致性（开发、测试、生产环境相同）、快速部署、资源隔离、易于扩展。Docker与Kubernetes（K8s）配合实现容器编排。
+
+问题：什么是RESTful API？REST API是什么？怎么设计好的API？
+答：REST（Representational State Transfer）是一种软件架构风格，RESTful API是遵循REST原则的Web API。REST的核心原则：资源导向（每个URL代表一个资源）、统一接口（使用标准HTTP方法）、无状态（每个请求包含所有必要信息）、可缓存（响应可被缓存）。HTTP方法的语义：GET（获取资源）、POST（创建资源）、PUT（全量更新资源）、PATCH（部分更新资源）、DELETE（删除资源）。RESTful API设计最佳实践：使用名词而非动词（/users而非/getUsers）、使用复数形式（/users而非/user）、嵌套表示关系（/users/123/orders）、使用HTTP状态码（200成功、201创建成功、400请求错误、401未认证、403未授权、404未找到、500服务器错误）、版本控制（/api/v1/users）、分页（?page=1&size=20）、过滤和排序（?status=active&sort=-created_at）、统一错误格式。API文档工具：Swagger/OpenAPI、Postman、Apifox。
+
+问题：什么是微服务架构？微服务和单体架构有什么区别？
+答：微服务架构是将应用拆分为多个小型、独立服务的架构方式，每个服务负责一个特定的业务功能。微服务与单体架构的区别：单体架构将所有功能打包在一个应用中，部署简单但扩展困难；微服务将功能拆分为独立服务，每个服务独立开发、部署、扩展。微服务的优势：技术多样性（不同服务可以使用不同技术栈）、独立部署（修改一个服务不影响其他服务）、弹性扩展（只扩展需要的服务）、团队自治（不同团队负责不同服务）、故障隔离（一个服务故障不影响其他服务）。微服务的挑战：分布式系统复杂性（网络延迟、数据一致性）、服务间通信（REST、gRPC、消息队列）、服务发现与注册（Consul、Eureka）、配置管理（配置中心）、监控和日志（分布式追踪）、部署复杂性（需要容器编排）。微服务的通信方式：同步（REST、gRPC）和异步（消息队列如Kafka、RabbitMQ）。微服务不是银弹，适合大型复杂项目，小型项目使用单体架构更合适。
+
+问题：什么是SQL？SQL怎么学？SQL有哪些常用操作？
+答：SQL（Structured Query Language）是用于管理关系型数据库的标准语言。SQL的核心操作：查询（SELECT，最常用）、插入（INSERT）、更新（UPDATE）、删除（DELETE）、创建表（CREATE TABLE）、修改表（ALTER TABLE）、删除表（DROP TABLE）。SELECT查询的基本语法：SELECT 列名 FROM 表名 WHERE 条件 ORDER BY 列名 LIMIT 数量。SQL的高级功能：JOIN（连接多表查询）、GROUP BY（分组聚合）、HAVING（分组过滤）、子查询（嵌套查询）、窗口函数（ROW_NUMBER、RANK、LAG/LEAD）、CTE（公用表表达式）。SQL的聚合函数：COUNT（计数）、SUM（求和）、AVG（平均值）、MAX（最大值）、MIN（最小值）。SQL的学习建议：先掌握基本CRUD→学习JOIN和子查询→掌握聚合和窗口函数→学习索引和性能优化→实践项目。SQL的应用：几乎所有后端开发、数据分析、数据工程都需要SQL。常用数据库：MySQL、PostgreSQL、SQLite、SQL Server、Oracle。
+
+问题：什么是NoSQL数据库？NoSQL和SQL有什么区别？MongoDB是什么？
+答：NoSQL（Not Only SQL）是非关系型数据库的统称，不使用传统的表格结构。NoSQL与SQL的区别：SQL使用固定的表结构（Schema），NoSQL使用灵活的数据模型；SQL支持复杂的JOIN查询，NoSQL通常不支持；SQL强调ACID事务，NoSQL强调BASE（基本可用、软状态、最终一致性）；SQL适合结构化数据，NoSQL适合半结构化和非结构化数据。NoSQL的类型：文档数据库（MongoDB，存储JSON文档）、键值数据库（Redis，简单的键值对）、列族数据库（Cassandra，按列存储）、图数据库（Neo4j，存储节点和关系）。MongoDB是最流行的NoSQL数据库，数据以BSON（二进制JSON）格式存储，支持灵活的文档结构、丰富的查询语言、水平扩展。MongoDB的常用操作：find（查询）、insertOne/insertMany（插入）、updateOne/updateMany（更新）、deleteOne/deleteMany（删除）、aggregate（聚合管道）。NoSQL的应用场景：大数据、实时Web应用、内容管理、物联网、社交网络。
+
+问题：什么是前端开发？前端开发学什么？React和Vue怎么选？
+答：前端开发是构建用户可见的网页和应用界面的技术。前端三大核心技术：HTML（页面结构）、CSS（样式美化）、JavaScript（交互逻辑）。前端开发的学习路径：HTML/CSS基础→JavaScript基础→DOM操作→ES6+新特性→前端框架→状态管理→路由→构建工具→TypeScript→性能优化。主流前端框架：React（Facebook，组件化、虚拟DOM、JSX语法、生态最大）、Vue（尤雨溪，渐进式、模板语法、易上手、中文文档好）、Angular（Google，全功能框架、TypeScript、适合大型项目）。React和Vue的选择：React适合大型项目、团队协作、需要丰富生态的场景；Vue适合中小型项目、快速开发、初学者。前端工程化工具：Webpack/Vite（构建工具）、ESLint（代码检查）、Prettier（代码格式化）、Jest/Vitest（测试框架）。前端的发展趋势：TypeScript普及、Server-Side Rendering（Next.js/Nuxt.js）、WebAssembly、微前端。
+
+问题：什么是后端开发？后端开发学什么？后端有哪些技术栈？
+答：后端开发是构建服务器端逻辑、数据库交互和API的技术。后端开发的核心知识：编程语言（Python/Java/Go/Node.js等）、数据库（MySQL/PostgreSQL/Redis等）、Web框架（Django/Flask/Spring Boot/Express等）、API设计（REST/GraphQL）、认证授权（JWT/OAuth2）、缓存（Redis/Memcached）、消息队列（Kafka/RabbitMQ）、容器化（Docker/K8s）、CI/CD（持续集成/持续部署）。主流后端技术栈：Python（Django全功能/Flask轻量/FastAPI高性能）、Java（Spring Boot企业级）、Go（Gin高性能/适合微服务）、Node.js（Express.js/Nest.js，前后端统一语言）、PHP（Laravel，Web开发）。后端开发的学习路径：选择语言→学习Web框架→数据库→API设计→认证授权→部署上线→性能优化→微服务。后端开发的职责：处理业务逻辑、数据存储和检索、API接口提供、安全性保障、性能优化、系统监控。
+
+问题：什么是算法和数据结构？为什么重要？怎么学习？
+答：算法是解决问题的步骤序列，数据结构是组织和存储数据的方式。算法和数据结构是计算机科学的核心基础。常见数据结构：数组（连续存储，O(1)随机访问）、链表（非连续存储，O(1)插入删除）、栈（后进先出LIFO）、队列（先进先出FIFO）、哈希表（O(1)查找，基于键值对）、树（层次结构，二叉树/红黑树/B树）、图（节点和边，表示网络关系）、堆（优先队列）。常见算法：排序（冒泡/选择/插入/快排/归并/堆排）、搜索（线性/二分/BFS/DFS）、动态规划（将问题分解为子问题，记忆化）、贪心（每步选择局部最优）、回溯（尝试所有可能，发现错误回退）、分治（将问题分成子问题分别解决）。算法复杂度用大O表示：O(1)<O(log n)<O(n)<O(n log n)<O(n²)<O(2ⁿ)。学习建议：先理解数据结构的特点→学习基本算法→刷LeetCode（从Easy开始）→总结模板→定期复习。算法能力是大厂面试的核心考察点。
+
+问题：什么是测试？软件测试有哪些类型？怎么写测试？
+答：软件测试是验证软件是否按预期工作的过程。测试的类型：单元测试（测试单个函数或模块，最小粒度）、集成测试（测试多个模块的协作）、端到端测试（模拟用户操作，测试完整流程）、性能测试（测试系统在高负载下的表现）、安全测试（测试系统的安全性）、回归测试（确保新代码不破坏已有功能）。测试方法：黑盒测试（不关心内部实现，只测试输入输出）、白盒测试（了解内部逻辑，测试代码路径）。测试驱动开发（TDD）：先写测试→再写代码→确保测试通过→重构。Python测试框架：pytest（最流行，简洁强大）、unittest（标准库）。测试最佳实践：测试独立（每个测试不依赖其他测试）、测试快速（快速反馈）、测试可重复（结果一致）、测试自动（CI/CD中自动运行）。代码覆盖率是衡量测试质量的指标之一，但高覆盖率不等于高质量测试。
+
+问题：什么是设计模式？设计模式有哪些？单例模式是什么？
+答：设计模式是软件开发中常见问题的可重用解决方案，由GoF（四人帮）在1994年系统化。设计模式分为三类：创建型（对象创建）、结构型（对象组合）、行为型（对象交互）。常见创建型模式：单例模式（确保一个类只有一个实例）、工厂模式（通过工厂方法创建对象）、建造者模式（分步构建复杂对象）。常见结构型模式：适配器模式（接口转换）、装饰器模式（动态添加功能）、代理模式（控制对象访问）、外观模式（简化复杂系统）。常见行为型模式：观察者模式（事件通知机制）、策略模式（算法可互换）、模板方法模式（定义算法骨架）、迭代器模式（顺序访问集合元素）。单例模式实现：Python中使用__new__方法或模块级变量实现。设计模式的使用建议：不要过度设计、先解决问题再考虑模式、理解模式的适用场景。设计模式是提升代码可维护性和可扩展性的重要工具。
+
+问题：什么是DevOps？DevOps是什么意思？CI/CD是什么？
+答：DevOps是Development（开发）和Operations（运维）的结合，是一种强调开发和运维协作的文化和实践。DevOps的核心原则：自动化（减少手动操作）、协作（开发和运维紧密合作）、持续改进（不断优化流程）、快速反馈（尽早发现问题）。CI/CD是DevOps的核心实践：CI（持续集成，Continuous Integration）：开发者频繁将代码合并到主分支，自动运行测试，及早发现问题；CD（持续交付/持续部署，Continuous Delivery/Deployment）：代码通过测试后自动部署到生产环境。CI/CD的工具链：代码管理（Git/GitHub/GitLab）、CI/CD工具（Jenkins、GitHub Actions、GitLab CI、CircleCI）、容器化（Docker）、容器编排（Kubernetes）、配置管理（Ansible、Terraform）、监控（Prometheus、Grafana）。DevOps的其他实践：基础设施即代码（IaC）、日志管理（ELK Stack）、告警系统、蓝绿部署、金丝雀发布。DevOps工程师需要掌握开发和运维的双重技能。
+
+问题：什么是云原生？Cloud Native是什么？Kubernetes是什么？
+答：云原生（Cloud Native）是充分利用云计算优势构建和运行应用的方法论。云原生的核心技术：容器化（Docker，应用打包和部署）、微服务（将应用拆分为小型服务）、容器编排（Kubernetes，管理容器）、服务网格（Istio，管理服务间通信）、声明式API（描述期望状态，而非具体步骤）。Kubernetes（K8s）是Google开源的容器编排系统，用于自动化部署、扩展和管理容器化应用。K8s的核心概念：Pod（最小部署单元，包含一个或多个容器）、Service（提供稳定的网络访问）、Deployment（管理Pod的副本和更新）、ConfigMap/Secret（配置管理）、Namespace（资源隔离）。K8s的优势：自动扩缩容（根据负载自动调整Pod数量）、自愈（自动重启失败的容器）、滚动更新（零停机部署）、服务发现和负载均衡。云原生的应用：互联网公司（高并发、快速迭代）、金融科技（弹性扩展）、物联网（海量设备管理）。
+
+问题：什么是安全编程？怎么防止SQL注入？XSS攻击是什么？
+答：安全编程是在编写代码时遵循安全最佳实践，防止安全漏洞。常见安全漏洞（OWASP Top 10）：SQL注入（通过SQL语句注入恶意代码）、XSS（跨站脚本攻击，在网页中注入恶意脚本）、CSRF（跨站请求伪造，伪造用户请求）、文件上传漏洞（上传恶意文件）、敏感数据泄露、身份认证漏洞。SQL注入的防御：使用参数化查询（PreparedStatement），不要拼接SQL字符串；使用ORM框架（自动处理参数化）；输入验证和过滤；最小权限原则（数据库用户只给必要权限）。XSS的防御：对用户输入进行转义（HTML转义、JavaScript转义）；使用Content Security Policy（CSP）；使用HttpOnly Cookie（防止JavaScript访问）；输入验证。安全编程的通用原则：最小权限原则、纵深防御（多层安全措施）、输入验证（永远不信任用户输入）、输出编码、及时更新依赖（修复已知漏洞）。
